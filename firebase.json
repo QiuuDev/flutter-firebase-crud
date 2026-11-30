@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ISI_FIREBASE_PROJECT_ID_ANDA_DISINI",
+          "appId": "ISI_FIREBASE_APP_ID_ANDROID_ANDA_DISINI",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ISI_FIREBASE_PROJECT_ID_ANDA_DISINI",
+          "configurations": {
+            "android": "ISI_FIREBASE_APP_ID_ANDROID_ANDA_DISINI",
+            "ios": "ISI_FIREBASE_APP_ID_IOS_ANDA_DISINI",
+            "macos": "ISI_FIREBASE_APP_ID_MACOS_ANDA_DISINI",
+            "web": "ISI_FIREBASE_APP_ID_WEB_ANDA_DISINI",
+            "windows": "ISI_FIREBASE_APP_ID_WINDOWS_ANDA_DISINI"
+          }
+        }
+      }
+    }
+  }
+}
